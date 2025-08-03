@@ -1,0 +1,7 @@
+openai
+openai-agents
+python-dotenv
+requests
+loguru
+
+awslabs.aws-documentation-mcp-server

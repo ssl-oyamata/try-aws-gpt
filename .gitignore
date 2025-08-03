@@ -1,0 +1,9 @@
+# 環境設定
+.env
+
+# Pythonキャッシュ
+__pycache__/
+*.pyc
+
+.venv/
+.idea/
